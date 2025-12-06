@@ -1,0 +1,104 @@
+/* Body & Fonts */
+:root {
+    --color-primary: #D00000;
+    --color-primary-dark: #a10;
+    --color-primary-darker: #a00;
+    --color-secondary: #fff;
+    --color-background: #F5F1E7;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-background);
+  scroll-behavior: smooth;
+  margin: 0;
+  color: #333;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background-color: var(--color-primary);
+  color: var(--color-secondary);
+  text-align: center;
+  padding: 80px 20px 40px 20px;
+  margin-bottom: 50px;
+  
+}
+
+/* Scrollspy Sidebar fixed top-right after header */
+.scrollspy-sidebar {
+  position: sticky;
+  top: 20px;
+  float: right;
+  margin-right: 20px;
+}
+
+.scrollspy-sidebar .nav-link {
+  color: #333;
+  padding: 0.25rem 0.5rem;
+  border-left: 3px solid transparent;
+  transition: all 0.3s;
+}
+
+.scrollspy-sidebar .nav-link.active {
+  font-weight: 700;
+  color: var(--color-primary);
+  border-left: 3px solid var(--color-primary);
+  background-color: transparent;
+}
+
+/* Main content spacing */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+b {
+  color: var(--color-primary);
+}
+h1{   font-weight: bold;
+}
+h2 {
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+p {
+  line-height: 1.6;
+}
+
+section {
+  background: var(--color-secondary);
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 3rem;
+  max-width: calc(100vw - 210px);
+}
+
+.heading-line {
+  border: none;
+  height: 3px;
+  background-color: var(--color-primary-dark);
+  margin: 0.5rem 0 1rem 0;
+  border-radius: 2px;
+  opacity: 100%;
+}
+
+h3 { 
+  font-size: smaller;
+}
+
+.hero-banner {
+    background: linear-gradient(rgba(208,0,0,0.6), rgba(208,0,0,0.6)), url('images/100419-Campus-Pan.jpg') center/cover no-repeat;
+    color: var(--color-secondary);
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    padding: 300px 20px 60px 20px;
+}
+.col-md-6 img {
+  height: 350px;      /* adjust as needed */
+  width: 100%;
+  object-fit: cover;  /* crops to fill space cleanly */
+  border-radius: 12px;
+}
